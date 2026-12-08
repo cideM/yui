@@ -17,6 +17,7 @@ local theme_fns = {
 	(require "themes/lightline/theme"),
 	(require "themes/fish/theme"),
 	(require "themes/css/theme"),
+	(require "themes/herdr/theme"),
 }
 
 -- This function is weird, but you don't really have to understand what it
@@ -80,6 +81,7 @@ kv.dark =
 
 return {
 	nvim_loader = require "themes/nvim/loader_template"("yui"),
+	herdr = require "themes/herdr/template"(kv),
 	light = {
 		nvim = require "themes/nvim/template"(
 			kv.light,
