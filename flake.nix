@@ -84,6 +84,27 @@
             };
         };
 
+        herdr = pkgs.stdenv.mkDerivation {
+          buildInputs = with pkgs; [
+            lua54Packages.lua
+          ];
+          pname = "yui";
+          version = "latest";
+          buildPhase = ''
+            make clean
+            make herdr/yui.toml
+          '';
+          installPhase = ''
+            mkdir -p $out
+            cp -r herdr $out
+          '';
+          src = with pkgs.lib;
+            cleanSourceWith {
+              filter = cleanSourceFilter;
+              src = ./.;
+            };
+        };
+
         alacritty = pkgs.stdenv.mkDerivation {
           buildInputs = with pkgs; [
             lua54Packages.lua
@@ -112,6 +133,7 @@
           neovim = neovim;
           alacritty = alacritty;
           ghostty = ghostty;
+          herdr = herdr;
           fish_dark = makeFishPlugin "fish_dark" "fish/yui_dark.fish";
           fish_light = makeFishPlugin "fish_light" "fish/yui.fish";
         };
