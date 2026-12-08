@@ -63,6 +63,7 @@ return function(colors, name)
 	${Tag}
 	${Delimiter}
 	${SpecialComment}
+	${RustCommentLineDoc}
 	${Debug}
 	${Underlined}
 	${Ignore}

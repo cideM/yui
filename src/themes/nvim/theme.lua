@@ -191,6 +191,7 @@ local function gen_variant(t, dsl)
 			guibg = t.layer1.bg,
 			gui = "NONE",
 		},
+		RustCommentLineDoc = link("rustCommentLineDoc", "OptionNormalComments"),
 		Todo = link("Todo", "DiffChange"),
 		MatchParen = hlgroup {
 			name = "MatchParen",

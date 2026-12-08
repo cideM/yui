@@ -57,6 +57,7 @@
 	hi Tag guifg=NONE ctermfg=NONE guibg=NONE ctermbg=NONE gui=NONE cterm=NONE
 	hi! link Delimiter Special
 	hi! link SpecialComment Special
+	hi! link rustCommentLineDoc Comment
 	hi! link Debug Special
 	hi Underlined guifg=NONE ctermfg=NONE guibg=NONE ctermbg=NONE gui=underline cterm=underline
 	hi Ignore guifg=fg ctermfg=fg guibg=NONE ctermbg=NONE
