@@ -44,7 +44,7 @@
 --color-inverted-success-bg: light-dark(#2a2d35, #e8e792);
 --color-inverted-success-fg-normal: light-dark(#70cf92, #346e27);
 --color-inverted-success-fg: light-dark(#70cf92, #565633);
---color-inverted-term-black: light-dark(#bbbbbb, #3D3C44);
+--color-inverted-term-black: light-dark(#36333c, #3D3C44);
 --color-inverted-term-blue: light-dark(#69aafd, #3856d1);
 --color-inverted-term-bright-black: light-dark(#46404a, #c9babf);
 --color-inverted-term-bright-blue: light-dark(#69aafd, #3856d1);
@@ -81,7 +81,7 @@
 --color-success-bg: light-dark(#e8e792, #2a2d35);
 --color-success-fg-normal: light-dark(#346e27, #70cf92);
 --color-success-fg: light-dark(#565633, #70cf92);
---color-term-black: light-dark(#3D3C44, #bbbbbb);
+--color-term-black: light-dark(#3D3C44, #36333c);
 --color-term-blue: light-dark(#3856d1, #69aafd);
 --color-term-bright-black: light-dark(#c9babf, #46404a);
 --color-term-bright-blue: light-dark(#3856d1, #69aafd);

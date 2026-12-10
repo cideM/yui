@@ -33,7 +33,7 @@ background = "#151717"
 text = "#c8c8d0"
 background = "#2e2e3c"
 [colors.normal]
-black = "#bbbbbb"
+black = "#36333c"
 red = "#F55661"
 green = "#70cf92"
 yellow = "#cfb787"

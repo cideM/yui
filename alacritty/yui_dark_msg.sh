@@ -20,7 +20,7 @@
 			'colors.footer_bar.background="#151717"'\
 			'colors.selection.foreground="#c8c8d0"'\
 			'colors.selection.background="#2e2e3c"'\
-			'colors.normal.black="#bbbbbb"'\
+			'colors.normal.black="#36333c"'\
 			'colors.normal.red="#F55661"'\
 			'colors.normal.green="#70cf92"'\
 			'colors.normal.yellow="#cfb787"'\
@@ -28,7 +28,7 @@
 			'colors.normal.magenta="#b5a0ff"'\
 			'colors.normal.cyan="#18c6ce"'\
 			'colors.normal.white="#f5f5f5"'\
-			'colors.bright.black="#bbbbbb"'\
+			'colors.bright.black="#36333c"'\
 			'colors.bright.red="#F55661"'\
 			'colors.bright.green="#70cf92"'\
 			'colors.bright.yellow="#cfb787"'\
