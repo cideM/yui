@@ -40,7 +40,7 @@ yellow = "#cfb787"
 blue = "#69aafd"
 magenta = "#b5a0ff"
 cyan = "#18c6ce"
-white = "#f5f5f5"
+white = "#aaaab5"
 [colors.bright]
 black = "#6d666d"
 red = "#F55661"
