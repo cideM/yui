@@ -116,14 +116,14 @@ M.msg = function(colors)
 			'colors.normal.magenta="${normal_magenta}"'\
 			'colors.normal.cyan="${normal_cyan}"'\
 			'colors.normal.white="${normal_white}"'\
-			'colors.bright.black="${normal_black}"'\
-			'colors.bright.red="${normal_red}"'\
-			'colors.bright.green="${normal_green}"'\
-			'colors.bright.yellow="${normal_yellow}"'\
-			'colors.bright.blue="${normal_blue}"'\
-			'colors.bright.magenta="${normal_magenta}"'\
-			'colors.bright.cyan="${normal_cyan}"'\
-			'colors.bright.white="${normal_white}"'
+			'colors.bright.black="${bright_black}"'\
+			'colors.bright.red="${bright_red}"'\
+			'colors.bright.green="${bright_green}"'\
+			'colors.bright.yellow="${bright_yellow}"'\
+			'colors.bright.blue="${bright_blue}"'\
+			'colors.bright.magenta="${bright_magenta}"'\
+			'colors.bright.cyan="${bright_cyan}"'\
+			'colors.bright.white="${bright_white}"'
 	]],
 		colors
 	)
