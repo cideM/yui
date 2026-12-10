@@ -225,7 +225,7 @@
 	if has('nvim')
 		hi @punctuation guifg=#5f5f72 ctermfg=241
 		hi SpecialKey guifg=#69aafd ctermfg=75 guibg=#292a3d ctermbg=236
-		let g:terminal_color_0 = '#bbbbbb'
+		let g:terminal_color_0 = '#36333c'
 		let g:terminal_color_1 = '#F55661'
 		let g:terminal_color_2 = '#70cf92'
 		let g:terminal_color_3 = '#cfb787'
@@ -294,7 +294,7 @@
 		hi! link StatusLineTermNC StatusLineNC
 		hi! link SpecialKey Whitespace
 		let g:terminal_ansi_colors = [
-			\ '#bbbbbb',
+			\ '#36333c',
 			\ '#F55661',
 			\ '#70cf92',
 			\ '#cfb787',

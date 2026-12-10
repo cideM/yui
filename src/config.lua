@@ -297,7 +297,13 @@ return {
 			),
 			fg_normal = dsl.get { "dark", "colors", "orange", "fg_normal" },
 		},
-		term_black = dsl.get { "dark", "fg" },
+		-- Programs paint black as a background (status bars, selections), so
+		-- it must stay dark: between bg and term_bright_black, not the light fg.
+		term_black = dsl.blend(
+			dsl.get { "dark", "fg" },
+			dsl.get { "dark", "bg" },
+			0.85
+		),
 		term_red = dsl.get { "dark", "colors", "red", "fg_normal" },
 		term_green = dsl.get { "dark", "colors", "green", "fg_normal" },
 		term_yellow = dsl.get { "dark", "colors", "yellow", "fg_normal" },
