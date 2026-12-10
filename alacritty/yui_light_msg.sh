@@ -28,7 +28,7 @@
 			'colors.normal.magenta="#8f35bd"'\
 			'colors.normal.cyan="#2c6a73"'\
 			'colors.normal.white="#909098"'\
-			'colors.bright.black="#c9babf"'\
+			'colors.bright.black="#9f8a99"'\
 			'colors.bright.red="#B22E32"'\
 			'colors.bright.green="#346e27"'\
 			'colors.bright.yellow="#b17900"'\
