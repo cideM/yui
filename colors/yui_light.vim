@@ -233,7 +233,7 @@
 		let g:terminal_color_5 = '#8f35bd'
 		let g:terminal_color_6 = '#2c6a73'
 		let g:terminal_color_7 = '#909098'
-		let g:terminal_color_8 = '#c9babf'
+		let g:terminal_color_8 = '#9f8a99'
 		let g:terminal_color_9 = '#B22E32'
 		let g:terminal_color_10 = '#346e27'
 		let g:terminal_color_11 = '#b17900'
@@ -302,7 +302,7 @@
 			\ '#8f35bd',
 			\ '#2c6a73',
 			\ '#909098',
-			\ '#c9babf',
+			\ '#9f8a99',
 			\ '#B22E32',
 			\ '#346e27',
 			\ '#b17900',

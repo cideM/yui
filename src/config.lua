@@ -149,13 +149,12 @@ return {
 		term_magenta = dsl.get { "light", "colors", "purple", "fg_normal" },
 		term_cyan = dsl.get { "light", "colors", "cyan", "fg_normal" },
 		term_white = brighten(dsl.get { "light", "fg" }, 3.5),
-		-- bright-black doubles as a subtle background (e.g. fzf's selected
-		-- line, --color=16). It must not equal `fg`, or dark text painted on
-		-- it becomes invisible; use a light warm-gray offset toward the bg.
+		-- Programs print dim text (hints, autosuggestions) in bright black, so it
+		-- stays readable, like Ghostty's default #666666 (about 2.4:1 on its bg).
 		term_bright_black = dsl.blend(
 			dsl.get { "light", "fg" },
 			dsl.get { "light", "bg" },
-			0.75
+			0.5
 		),
 		term_bright_red = dsl.get { "light", "colors", "red", "fg_normal" },
 		term_bright_green = dsl.get { "light", "colors", "green", "fg_normal" },
@@ -311,13 +310,12 @@ return {
 		term_magenta = dsl.get { "dark", "colors", "purple", "fg_normal" },
 		term_cyan = dsl.get { "dark", "colors", "cyan", "fg_normal" },
 		term_white = brighten(dsl.get { "dark", "fg" }, 3.5),
-		-- bright-black doubles as a subtle background (e.g. fzf's selected
-		-- line, --color=16). It must not equal `fg`, or light text painted on
-		-- it becomes invisible; use a warm-gray offset toward the bg.
+		-- Programs print dim text (hints, autosuggestions) in bright black, so it
+		-- stays readable, like Ghostty's default #666666 (about 2.4:1 on its bg).
 		term_bright_black = dsl.blend(
 			dsl.get { "dark", "fg" },
 			dsl.get { "dark", "bg" },
-			0.75
+			0.5
 		),
 		term_bright_red = dsl.get { "dark", "colors", "red", "fg_normal" },
 		term_bright_green = dsl.get { "dark", "colors", "green", "fg_normal" },
