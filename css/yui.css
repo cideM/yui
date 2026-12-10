@@ -58,7 +58,7 @@
 --color-inverted-term-green: light-dark(#70cf92, #346e27);
 --color-inverted-term-magenta: light-dark(#b5a0ff, #8f35bd);
 --color-inverted-term-red: light-dark(#F55661, #B22E32);
---color-inverted-term-white: light-dark(#f5f5f5, #909098);
+--color-inverted-term-white: light-dark(#aaaab5, #909098);
 --color-inverted-term-yellow: light-dark(#cfb787, #b17900);
 --color-inverted-warning-bg: light-dark(#302b38, #fde37c);
 --color-inverted-warning-fg-normal: light-dark(#cfb787, #b17900);
@@ -95,7 +95,7 @@
 --color-term-green: light-dark(#346e27, #70cf92);
 --color-term-magenta: light-dark(#8f35bd, #b5a0ff);
 --color-term-red: light-dark(#B22E32, #F55661);
---color-term-white: light-dark(#909098, #f5f5f5);
+--color-term-white: light-dark(#909098, #aaaab5);
 --color-term-yellow: light-dark(#b17900, #cfb787);
 --color-warning-bg: light-dark(#fde37c, #302b38);
 --color-warning-fg-normal: light-dark(#b17900, #cfb787);

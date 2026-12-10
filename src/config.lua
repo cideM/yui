@@ -309,7 +309,9 @@ return {
 		term_blue = dsl.get { "dark", "colors", "blue", "fg_normal" },
 		term_magenta = dsl.get { "dark", "colors", "purple", "fg_normal" },
 		term_cyan = dsl.get { "dark", "colors", "cyan", "fg_normal" },
-		term_white = brighten(dsl.get { "dark", "fg" }, 3.5),
+		-- Programs print plain text in white, so it matches the text color;
+		-- bright white stays the brightest slot, for emphasis.
+		term_white = dsl.get { "dark", "canvas", "fg" },
 		-- Programs print dim text (hints, autosuggestions) in bright black, so it
 		-- stays readable, like Ghostty's default #666666 (about 2.4:1 on its bg).
 		term_bright_black = dsl.blend(
@@ -328,6 +330,6 @@ return {
 			"fg_normal",
 		},
 		term_bright_cyan = dsl.get { "dark", "colors", "cyan", "fg_normal" },
-		term_bright_white = dsl.get { "dark", "term_white" },
+		term_bright_white = brighten(dsl.get { "dark", "fg" }, 3.5),
 	},
 }
