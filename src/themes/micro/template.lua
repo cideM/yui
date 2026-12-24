@@ -3,6 +3,9 @@ local interpolate = require("lib/strings").interpolate
 -- A group without a background uses the one of 'default'. Sub-groups such as
 -- 'constant.string' fall back to their parent ('constant'), so only the ones
 -- that differ from it are listed.
+--
+-- 'divider' has its colors swapped on purpose: micro's 'divreverse' option, on
+-- by default, draws it reversed.
 return function(colors)
 	return interpolate(
 		[[
@@ -43,7 +46,7 @@ color-link gutter-warning "${micro_gutter_warning}"
 color-link diff-added "${micro_diff_added}"
 color-link diff-modified "${micro_diff_modified}"
 color-link diff-deleted "${micro_diff_deleted}"
-color-link divider "${micro_divider}"
+color-link divider "${micro_bg},${micro_divider}"
 color-link scrollbar "${micro_scrollbar}"
 color-link message "${micro_fg}"
 color-link error-message "${micro_error_message_fg},${micro_error_message_bg}"
