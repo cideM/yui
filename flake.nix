@@ -105,6 +105,28 @@
             };
         };
 
+        micro = pkgs.stdenv.mkDerivation {
+          buildInputs = with pkgs; [
+            lua54Packages.lua
+          ];
+          pname = "yui";
+          version = "latest";
+          buildPhase = ''
+            make clean
+            make micro/yui_light.micro
+            make micro/yui_dark.micro
+          '';
+          installPhase = ''
+            mkdir -p $out
+            cp -r micro $out
+          '';
+          src = with pkgs.lib;
+            cleanSourceWith {
+              filter = cleanSourceFilter;
+              src = ./.;
+            };
+        };
+
         alacritty = pkgs.stdenv.mkDerivation {
           buildInputs = with pkgs; [
             lua54Packages.lua
@@ -134,6 +156,7 @@
           alacritty = alacritty;
           ghostty = ghostty;
           herdr = herdr;
+          micro = micro;
           fish_dark = makeFishPlugin "fish_dark" "fish/yui_dark.fish";
           fish_light = makeFishPlugin "fish_light" "fish/yui.fish";
         };

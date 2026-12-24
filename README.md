@@ -29,14 +29,17 @@ Besides Vim and Neovim, YUI generates themes for a few other programs. All of th
 | [Alacritty](https://alacritty.org/)                   | `alacritty/yui_{light,dark}.toml`, `alacritty/yui_{light,dark}.yml` (legacy YAML config), `alacritty/yui_{light,dark}_msg.sh` (switch theme at runtime via `alacritty msg`) | `alacritty`               |
 | [Ghostty](https://ghostty.org/)                       | `ghostty/yui_light`, `ghostty/yui_dark`                                                                                                                                     | `ghostty`                 |
 | herdr                                                 | `herdr/yui.toml` (light and dark in one file)                                                                                                                               | `herdr`                   |
+| [micro](https://micro-editor.github.io/)             | `micro/yui_light.micro`, `micro/yui_dark.micro`                                                                                                                              | `micro`                   |
 | [fish](https://fishshell.com/)                        | `fish/yui.fish` (light), `fish/yui_dark.fish`                                                                                                                               | `fish_light`, `fish_dark` |
 | CSS                                                   | `css/yui.css` (uses `light-dark()`), `css/yui_light.css`, `css/yui_dark.css`                                                                                                | —                         |
 
-The Nix packages for Alacritty, Ghostty and herdr contain the respective folder (e.g. `$out/ghostty/yui_dark`), the fish packages are fish plugins that put the colors in `conf.d/`. For example, to build the Ghostty theme:
+The Nix packages for Alacritty, Ghostty, herdr and micro contain the respective folder (e.g. `$out/ghostty/yui_dark`), the fish packages are fish plugins that put the colors in `conf.d/`. For example, to build the Ghostty theme:
 
 ```sh
 nix build github:cideM/yui#ghostty
 ```
+
+For micro, copy the files to `~/.config/micro/colorschemes/` and run `set colorscheme yui_light` (or `yui_dark`). The theme needs a terminal with true color support; depending on the terminal you may have to set `MICRO_TRUECOLOR=1`.
 
 ## Contributing
 

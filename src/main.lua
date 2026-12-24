@@ -18,6 +18,7 @@ local theme_fns = {
 	(require "themes/fish/theme"),
 	(require "themes/css/theme"),
 	(require "themes/herdr/theme"),
+	(require "themes/micro/theme"),
 }
 
 -- This function is weird, but you don't really have to understand what it
@@ -99,6 +100,7 @@ return {
 		),
 		fish = require "themes/fish/template"(kv.light),
 		ghostty = require "themes/ghostty/template"(kv.light),
+		micro = require "themes/micro/template"(kv.light),
 	},
 	dark = {
 		nvim = require "themes/nvim/template"(kv.dark, context.dark.theme_name),
@@ -114,5 +116,6 @@ return {
 		),
 		fish = require "themes/fish/template"(kv.dark),
 		ghostty = require "themes/ghostty/template"(kv.dark),
+		micro = require "themes/micro/template"(kv.dark),
 	},
 }
