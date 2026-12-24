@@ -1,5 +1,5 @@
 .PHONY: all
-all: colors/yui.vim colors/yui_dark.vim colors/yui_light.vim doc/yui.txt autoload/lightline/colorscheme/yui_dark.vim autoload/lightline/colorscheme/yui.vim alacritty/yui_dark.toml alacritty/yui_dark.yml alacritty/yui_light.yml alacritty/yui_light.toml alacritty/yui_dark_msg.sh alacritty/yui_light_msg.sh fish/yui.fish fish/yui_dark.fish css/yui.css css/yui_light.css css/yui_dark.css html/index.html ghostty/yui_dark ghostty/yui_light herdr/yui.toml
+all: colors/yui.vim colors/yui_dark.vim colors/yui_light.vim doc/yui.txt autoload/lightline/colorscheme/yui_dark.vim autoload/lightline/colorscheme/yui.vim alacritty/yui_dark.toml alacritty/yui_dark.yml alacritty/yui_light.yml alacritty/yui_light.toml alacritty/yui_dark_msg.sh alacritty/yui_light_msg.sh fish/yui.fish fish/yui_dark.fish css/yui.css css/yui_light.css css/yui_dark.css html/index.html ghostty/yui_dark ghostty/yui_light herdr/yui.toml micro/yui_light.micro micro/yui_dark.micro
 
 lua_path = src/?.lua;src/lib/?.lua
 lua_files = $(shell find src)
@@ -88,6 +88,14 @@ herdr/yui.toml: $(lua_files)
 	@mkdir -p herdr
 	LUA_PATH="$(lua_path)" lua -e 'print(require("main").herdr)' > $@
 
+micro/yui_light.micro: $(lua_files)
+	@mkdir -p micro
+	LUA_PATH="$(lua_path)" lua -e 'print(require("main").light.micro)' > $@
+
+micro/yui_dark.micro: $(lua_files)
+	@mkdir -p micro
+	LUA_PATH="$(lua_path)" lua -e 'print(require("main").dark.micro)' > $@
+
 .PHONY: clean
 clean:
-	@rm -rf colors/ autoload/lightline/ alacritty/ fish/ ghostty/ herdr/ doc/ css/ html/
+	@rm -rf colors/ autoload/lightline/ alacritty/ fish/ ghostty/ herdr/ micro/ doc/ css/ html/
